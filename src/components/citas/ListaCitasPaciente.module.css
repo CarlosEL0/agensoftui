@@ -1,0 +1,158 @@
+.container {
+  margin-top: 1rem;
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.filterGroup label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #666;
+}
+
+.select, .searchInput {
+  padding: 0.6rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  min-width: 150px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.noData {
+  text-align: center;
+  padding: 3rem;
+  background: #fff;
+  border-radius: 12px;
+  border: 2px dashed #eee;
+  color: #999;
+  grid-column: 1 / -1;
+}
+
+.citaCard {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.citaCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.estadoIndicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 100%;
+}
+
+.info h3 {
+  margin: 0 0 1rem 0;
+  color: #1e88e5;
+  font-size: 1.2rem;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 0.5rem;
+}
+
+.info p {
+  margin: 0.5rem 0;
+  color: #444;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.statusBadge {
+  display: inline-block;
+  margin-top: 1.2rem;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Colores por estado */
+.pendiente { 
+  background-color: #fff3cd !important; 
+  color: #856404 !important; 
+}
+
+.confirmada { 
+  background-color: #d4edda !important; 
+  color: #155724 !important; 
+}
+
+.completada {
+  background-color: #e2e3e5 !important;
+  color: #383d41 !important;
+}
+
+.recorrida { 
+  background-color: #cce5ff !important; 
+  color: #004085 !important; 
+}
+
+.cancelada { 
+  background-color: #f8d7da !important; 
+  color: #721c24 !important; 
+}
+
+/* Colores para el indicador lateral */
+div.pendiente { background-color: #ffc107 !important; }
+div.confirmada { background-color: #28a745 !important; }
+div.completada { background-color: #6c757d !important; }
+div.recorrida { background-color: #007bff !important; }
+div.cancelada { background-color: #dc3545 !important; }
+
+.cancelarBtn {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.6rem;
+  background-color: #fff;
+  border: 1px solid #dc3545;
+  color: #dc3545;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.cancelarBtn:hover:not(:disabled) {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.cancelarBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

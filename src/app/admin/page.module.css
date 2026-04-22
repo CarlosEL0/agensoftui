@@ -1,0 +1,74 @@
+.adminContainer {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.title {
+  color: #333;
+  margin: 0;
+  font-size: 2rem;
+}
+
+.stats {
+  display: flex;
+  gap: 1rem;
+}
+
+.statCard {
+  background: white;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #eaeaea;
+  text-align: center;
+}
+
+.statCard h4 {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.statCard p {
+  margin: 0.5rem 0 0 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1e88e5;
+}
+
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin: 2rem 0 1rem 0;
+  border-bottom: 2px solid #eaeaea;
+  padding-bottom: 1px;
+}
+
+.tab {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #666;
+  transition: all 0.2s;
+  border-bottom: 3px solid transparent;
+}
+
+.tab:hover {
+  color: #1e88e5;
+}
+
+.tabActive {
+  color: #1e88e5;
+  border-bottom-color: #1e88e5;
+  font-weight: bold;
+}
